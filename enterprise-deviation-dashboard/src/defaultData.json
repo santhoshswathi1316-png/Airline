@@ -1,0 +1,34 @@
+{
+  "stats": [
+    { "title": "Total Requests", "value": "128" },
+    { "title": "Pending Approvals", "value": "24" },
+    { "title": "Approved", "value": "86" },
+    { "title": "Rejected", "value": "18" }
+  ],
+  "requests": [
+    {
+      "id": "DEV-2024-00128",
+      "type": "Billing Credit Threshold",
+      "stage": "Finance Approval",
+      "status": "In Progress"
+    },
+    {
+      "id": "DEV-2024-00127",
+      "type": "Bandwidth Increase",
+      "stage": "Network Approval",
+      "status": "Pending"
+    },
+    {
+      "id": "DEV-2024-00126",
+      "type": "SLA Waiver",
+      "stage": "Compliance Approval",
+      "status": "Approved"
+    }
+  ],
+  "auditLogs": [
+    "Request created",
+    "Finance approval completed",
+    "Compliance validation initiated",
+    "AI generated governance summary"
+  ]
+}
